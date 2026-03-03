@@ -10,8 +10,8 @@ class BaseChessPiece(ABC):
         self.is_alive = True
         self.board = None
     @abstractmethod
-    def move(self):
-        pass
+    def move(self, movement:str):
+        print(movement)
 
     @abstractmethod
     def die(self):
@@ -30,7 +30,8 @@ class Pawn(BaseChessPiece):
         super().__init__(color=color, name='Pawn', symbol="-", identifier=identifier)
 
     def move(self):
-        print("Pawn moves forward 1 position")
+        movement = "Pawn moves forward 1 position"
+        super().move(movement)
 
     def die(self):
         return super().die()
@@ -41,7 +42,8 @@ class Rook(BaseChessPiece):
         super().__init__(color=color, name='Rook', symbol="R", identifier=identifier)
 
     def move(self):
-        print("Rook moves in a straight line")
+        movement = "Rook moves in a straight line"
+        super().move(movement)
 
     def die(self):
         return super().die()
@@ -52,7 +54,8 @@ class Bishop(BaseChessPiece):
         super().__init__(color=color, name='Bishop', symbol="B", identifier=identifier)
 
     def move(self):
-        print("Bishop moves diagonally")
+        movement = "Bishop moves diagonally"
+        super().move(movement)
 
     def die(self):
         return super().die()
@@ -63,7 +66,8 @@ class Queen(BaseChessPiece):
         super().__init__(color=color, name='Queen', symbol="Q", identifier=identifier)
 
     def move(self):
-        print("Queen moves in both the bishop and rook directions")
+        movement = "Queen moves in both the bishop and rook directions"
+        super().move(movement)
 
     def die(self):
         return super().die()
@@ -74,7 +78,8 @@ class King(BaseChessPiece):
         super().__init__(color=color, name='King', symbol="K", identifier=identifier)
 
     def move(self):
-        print("King moves in any direction 1 at a time")
+        movement = "King moves in any direction 1 at a time"
+        super().move(movement)
 
     def die(self):
         return super().die()
@@ -85,7 +90,8 @@ class Knight(BaseChessPiece):
         super().__init__(color=color, name='Knight', symbol="N", identifier=identifier)
 
     def move(self):
-        print("Knight moves in an L shape")
+        movement = "Knight moves in an L shape"
+        super().move(movement)
 
     def die(self):
         return super().die()
