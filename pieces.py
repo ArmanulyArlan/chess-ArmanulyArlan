@@ -26,7 +26,7 @@ class BaseChessPiece(ABC):
 
 class Pawn(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='Pawn', symbol="-", identifier=identifier)
 
     def move(self):
@@ -37,7 +37,7 @@ class Pawn(BaseChessPiece):
     
 class Rook(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='Rook', symbol="R", identifier=identifier)
 
     def move(self):
@@ -48,7 +48,7 @@ class Rook(BaseChessPiece):
     
 class Bishop(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='Bishop', symbol="B", identifier=identifier)
 
     def move(self):
@@ -59,7 +59,7 @@ class Bishop(BaseChessPiece):
     
 class Queen(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='Queen', symbol="Q", identifier=identifier)
 
     def move(self):
@@ -70,7 +70,7 @@ class Queen(BaseChessPiece):
     
 class King(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='King', symbol="K", identifier=identifier)
 
     def move(self):
@@ -81,7 +81,7 @@ class King(BaseChessPiece):
     
 class Knight(BaseChessPiece):
 
-    def __init__(self, color, name, symbol, identifier, position):
+    def __init__(self, color, identifier):
         super().__init__(color=color, name='Knight', symbol="N", identifier=identifier)
 
     def move(self):
